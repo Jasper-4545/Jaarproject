@@ -4,4 +4,3 @@ Je hebt de Windows en macOS versie die je kan spelen zonder Godot engine.
 Voor de Godot engine versie:
 https://godotengine.org/download/windows/
 https://godotengine.org/download/macos/
-https://godotengine.org/download/linux/
