@@ -1,3 +1,4 @@
-Download via Releases: https://github.com/Jasper-4545/Jaarproject/releases 
-De exe is de game dat je kan spelen zonder Godot engine.
-het andere is de Godot engine file daar heb je https://godotengine.org/download/windows/ voor nodig.
+Download via Releases: https://github.com/Jasper-4545/Jaarproject/releases
+
+Je hebt de Windows en macOS versie die je kan spelen zonder Godot engine.
+Voor de Godot engine versie heb je https://godotengine.org/download/windows/ nodig.
